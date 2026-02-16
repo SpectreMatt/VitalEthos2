@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "409469897388",
+    "project_id": "vitalethos-dbca6",
+    "storage_bucket": "vitalethos-dbca6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409469897388:android:5049964f10d4810ef8ed09",
+        "android_client_info": {
+          "package_name": "com.example.vitalethoss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3L7PAEKKCktg1KVQdCzWf4JvZPdgs0Fc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409469897388:android:ab49b416468311f6f8ed09",
+        "android_client_info": {
+          "package_name": "com.example.vitalethoss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3L7PAEKKCktg1KVQdCzWf4JvZPdgs0Fc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
